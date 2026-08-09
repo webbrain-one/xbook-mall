@@ -1,3 +1,5 @@
+
+
 # xbook-mall
 ![https://img.shields.io/badge/springboot-2.1.3-yellow.svg?longCache=true&style=flat-square](https://img.shields.io/badge/springboot-2.1.3-yellow.svg?longCache=true&style=flat-square)
 ![https://img.shields.io/badge/dubbo-2.6.6-orange.svg?longCache=true&style=flat-square](https://img.shields.io/badge/dubbo-2.6.6-orange.svg?longCache=true&style=flat-square)
@@ -63,7 +65,7 @@ xbook-mall -- 父项目，依赖管理
 
 ## 启动
 1. `git clone git@github.com:AnthonyZero/xbook-mall.git`
-2. 创建数据库xbook,执行SQL脚本
+2. 创建数据库xbook,执行 `sqlscript/xbook.sql` 脚本
 3. 本地启动redis zookeeper
 4. 根据自己环境修改application-dev.yml中数据源和redis配置，启动Dubbo服务
 5. 移步到[xbook-mall-web](https://github.com/AnthonyZero/xbook-mall-web), 启动前端项目
